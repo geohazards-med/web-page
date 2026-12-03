@@ -1,5 +1,5 @@
 {
-  "fecha_ejecucion": "2026-12-02T08:22:51",
+  "fecha_ejecucion": "2026-12-03T13:00:44",
   "resultados": [
     {
       "subregion": "Occidente",
@@ -33,8 +33,8 @@
       "subregion": "Bajo cauca",
       "estacion_nombre": "MARGENTO",
       "estacion_codigo": "0025027050",
-      "status": "ok",
-      "error": null
+      "status": "sin_datos",
+      "error": "La API de IDEAM respondió con error 503 para la estación 0025027050."
     },
     {
       "subregion": "Oriente",
